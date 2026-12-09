@@ -1,8 +1,1 @@
-{
-  "_about": "Word lists and messages used by backend/moderation.js. Owner: Content (branch: content), with the young people.",
-  "_how_to_write": "Words in the young people's slang and languages. Order: danger, then personal details, then unkind.",
-  "danger": { "phrases": [] },
-  "personalInfo": { "patterns": [] },
-  "unkind": { "phrases": [] },
-  "messages": { "danger": "", "personalInfo": "", "unkind": "", "published": "" }
-}
+{}

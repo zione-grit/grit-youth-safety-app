@@ -1,13 +1,1 @@
-{
-  "_about": "Every word on every screen, in one place, so the young people can change words without touching code. Owner: UX/UI (branch: ux). Also needs: Content (help and safety wording), the young people (every word).",
-  "_how_to_write": "Plain, short, no blame. Say what will happen before it happens. Fill in each text below.",
-  "appName": "",
-  "menu": { "home": "", "controlCentre": "", "factCheck": "", "socialSpace": "", "whatHasWorked": "", "talkToSomeone": "" },
-  "home": { "title": "", "intro": "" },
-  "controlCentre": { "title": "", "intro": "" },
-  "factCheck": { "title": "", "intro": "", "button": "", "aiWarning": "" },
-  "socialSpace": { "title": "", "intro": "", "writeHint": "" },
-  "whatHasWorked": { "title": "", "intro": "", "writeHint": "" },
-  "talkToSomeone": { "title": "", "intro": "" },
-  "panic": { "button": "", "title": "" }
-}
+{}

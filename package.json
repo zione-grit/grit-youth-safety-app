@@ -1,11 +1,12 @@
 {
-  "_about": "Project settings. Owner: Back-end team (branch: backend). Front-end adds a package here only if the whole team agrees: fewer packages, fewer problems.",
-  "_what_to_write": [
-    "name and version of the app",
-    "scripts.start: the command that starts the server (for example node backend/server.js)",
-    "engines.node: the Node.js version (20 or newer)",
-    "dependencies: only packages the app really needs"
-  ],
   "name": "grit-youth-safety-app",
-  "private": true
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
 }

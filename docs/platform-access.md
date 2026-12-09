@@ -1,6 +1,6 @@
 # What our app can and can't do inside other platforms
 
-Owner: Back-end (branch: backend). Explain this early and in plain words, so the young people can choose what goes into the prototype.
+Explain this early and in plain words, so the young people can choose what goes into the prototype.
 
 | What the young people want | Possible from an outside app? | What we can do instead |
 |---|---|---|

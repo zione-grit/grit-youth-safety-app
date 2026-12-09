@@ -1,6 +1,6 @@
 # Privacy checklist
 
-Owner: Back-end (branch: backend). Checked before every merge.
+Back-end team. Checked before the final version.
 
 - [ ] We collect only what each feature needs.
 - [ ] No real names, phone numbers, schools, locations or photos of people.

@@ -1,6 +1,6 @@
 # Data architecture (Sprint 1)
 
-Owner: Back-end (branch: backend). Data minimisation first: if we don't need it, we don't collect it.
+Data minimisation first: if we don't need it, we don't collect it.
 
 | Data | Do we need it? | Where is it kept? | For how long? | Who can see it? | Does it leave the phone? |
 |---|---|---|---|---|---|
