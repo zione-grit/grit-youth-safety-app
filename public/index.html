@@ -1,0 +1,53 @@
+<!doctype html>
+<!--
+  ================================================================
+  TEAM: Front-end            BRANCH: frontend
+  ================================================================
+  The page shell. Every screen is drawn inside <main id="screen">.
+
+  HERE YOU WILL WRITE:
+  1. The top bar: the app name (the young people choose the name).
+  2. The panic button. It must be on EVERY screen. How it looks
+     (discreet or obvious) is the young people's decision, with UX.
+  3. The menu or tabs to move between the screens.
+  4. The quick-exit cover: a boring screen that hides the app at once
+     (for example a weather screen).
+
+  Words: don't type them here. They come from ui-text.json (UX team),
+  so the young people can change words without touching code.
+  ================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safety app (prototype)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span id="appName">App name</span>
+    <!-- HERE YOU WILL WRITE: the panic button. See screens/panic.js. -->
+    <button id="panicButton" class="panic" aria-label="Help">Help</button>
+  </header>
+
+  <main id="screen" tabindex="-1"></main>
+
+  <!-- HERE YOU WILL WRITE: the menu. One button per screen. -->
+  <nav id="tabs" class="tabs"></nav>
+
+  <!-- HERE YOU WILL WRITE: the panic sheet and the quick-exit cover (see screens/panic.js). -->
+  <div id="panicSheet" hidden></div>
+  <div id="cover" hidden></div>
+
+  <!-- The screens first, then script.js, which starts the app. -->
+  <script src="screens/home.js"></script>
+  <script src="screens/control-centre.js"></script>
+  <script src="screens/fact-check.js"></script>
+  <script src="screens/social-space.js"></script>
+  <script src="screens/what-has-worked.js"></script>
+  <script src="screens/talk-to-someone.js"></script>
+  <script src="screens/panic.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

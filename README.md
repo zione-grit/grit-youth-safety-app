@@ -1,42 +1,59 @@
 # GRIT youth-controlled safety app (hackathon prototype)
 
-Built at the GRIT Youth-Led Hackathon, 9 to 11 December 2026, UniPOD Johannesburg, with the young researchers of the Johannesburg cohort as lead consultants.
+Built at the GRIT Youth-Led Hackathon, 9 to 11 December 2026, UniPOD Johannesburg, with the young researchers as lead consultants. The young people hold the brief. They decide whether a feature reflects what they found.
 
-The young people hold the brief. They decide whether a feature reflects what they found. The teams build, advise on what is feasible and explain the trade-offs.
+## How this repo works
+
+Every file already exists, with notes at the top saying **which team edits it** and **"HERE YOU WILL WRITE"** what goes in it. Teams fill the files in. Nobody has to create the structure.
+
+| Team | Branch | Files you edit |
+|---|---|---|
+| UX/UI | `ux` | `public/styles.css`, `public/ui-text.json`, `ux/` |
+| Front-end | `frontend` | `public/index.html`, `public/script.js`, `public/screens/*.js` |
+| Back-end and Safety | `backend` | `server/*.js`, `server/system-prompt.md`, `package.json`, `docs/data-architecture.md`, `docs/platform-access.md`, `docs/privacy-and-popia.md`, `docs/api.md` |
+| Content, safeguarding and moderation | `content` | everything in `content/` |
+| Merging team | `main` | merges the branches; `docs/decisions.md`, `docs/scope.md` |
+
+**Edit only your team's files.** Then merging is easy, because two teams never change the same file.
+
+## Editing online
+
+- **One file:** open it on GitHub on your team's branch → pencil icon → edit → **Commit changes** (to your branch).
+- **Many files at once:** on the repo page press the **.** key. This opens an editor in the browser (github.dev). Check that your branch shows bottom left, then commit from the Source Control icon on the left.
+- **Running the app** needs a laptop (`npm start`) or the live link. See below.
+
+## Running it (laptop)
+
+```
+npm start
+```
+
+Then open http://localhost:3000. No packages to install. You need Node.js 20 or newer. On Windows PowerShell, use `npm.cmd start`.
+
+## How the parts connect
+
+```
+public/index.html      the page shell (Front-end)
+public/script.js       starts the app, moves between screens (Front-end)
+public/screens/*.js    one file per feature (Front-end)
+public/styles.css      the look (UX/UI)
+public/ui-text.json    every word on screen (UX/UI)
+content/...            guidance, help numbers, moderation rules, topics (Content)
+server/server.js       serves the app and the content, and answers /api/... (Back-end)
+server/factcheck.js    the AI (Back-end)
+server/moderation.js   checks Social Space and What Has Worked posts (Back-end, using Content's rules)
+```
 
 ## The features (from the young people's concept brief)
 
-| Feature | In one line |
-|---|---|
-| Control Centre | One place to manage Facebook, Instagram, TikTok and other apps. Only the young person can change it. |
-| Fact-Check | Check a post and get a short, plain answer with sources. |
-| Panic Button | The GRIT panic button, on every screen. Young people decide how it looks. |
-| Social Space | A community with pseudonyms, no location, no identifying details. Moderation co-created with the young people. |
-| What Has Worked | Peer advice on what helped after online harm. A post showing danger goes straight to a trained adult. |
-| Talk to someone | A route to a social worker or partner organisation, if the young people choose it. |
-| Second Thought | **Under ethical review. Not built at this hackathon.** |
-
-More: `docs/features.md`.
-
-## The four teams and their branches
-
-| Team | Branch | Folder | Responsible for |
-|---|---|---|---|
-| UX/UI | `ux` | `ux/` | User flows, language, visual design, accessibility |
-| Front-end | `frontend` | `frontend/` | The screens, navigation, moving through the app |
-| Back-end and Safety | `backend` | `backend/` | Data handling, anonymity, ethical architecture, AI, what the app can and can't access in other platforms |
-| Content, safeguarding and moderation | `content` | `content/` | Threat guidance, referral pathways, peer support language, the Social Space moderation model |
-
-`main` is the joined-up app. Only the integration lead merges into `main`.
+Control Centre · Fact-Check · Panic Button · Social Space · What Has Worked · Talk to someone. **Second Thought is under ethical review and is not built.** More in `docs/features.md`.
 
 ## Rules for everyone
 
-1. **Test data only.** No real names, photos, voices, phone numbers, schools, chats or stories. Ever. See `SAFEGUARDING.md`.
-2. **No keys or passwords in this repo.** Keys go in hosting settings or a local `.env` file (never uploaded).
-3. Work on your team's branch, in your team's folder. See `CONTRIBUTING.md`.
-4. Record decisions and trade-offs in `docs/decisions.md`, so the build can continue after the hackathon.
+1. **Test data only.** No real names, photos, voices, numbers, schools, chats or stories. See `SAFEGUARDING.md`.
+2. **No keys in this repo.** Keys go in the hosting settings or a local `.env` file.
+3. Record decisions and trade-offs in `docs/decisions.md`.
 
 ## Merge times
 
-- Day 1, 14:50 regroup: each team's work is merged into `main`.
-- Day 2, Sprint 4 (13:15 to 14:50): final integration. **Freeze at 14:00**: fixes only after that.
+Day 1 at the 14:50 regroup, and Day 2 in Sprint 4 (13:15 to 14:50). **Freeze at 14:00 on Day 2**: fixes only after that.

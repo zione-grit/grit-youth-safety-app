@@ -1,0 +1,52 @@
+/* ================================================================
+   TEAM: UX/UI               BRANCH: ux
+   ================================================================
+   The look of the whole app.
+
+   HERE YOU WILL WRITE:
+   1. Colours: change the variables below. Check contrast (dark on light).
+   2. Fonts and sizes: at least 16px; big enough to read when scared or in a hurry.
+   3. Buttons: at least 44px tall, easy for a thumb.
+   4. How the panic button looks (discreet or obvious: the young people decide).
+   5. The quick-exit cover (it must look like a real, boring app).
+   6. Styles for each screen. Keep them in the sections below.
+
+   Check every screen against ux/accessibility.md.
+   ================================================================ */
+
+/* ---------- Colours and sizes ---------- */
+:root {
+  --bg: #ffffff;
+  --text: #1f2937;
+  --accent: #2a9db5;
+  --danger: #c0392b;
+  --muted: #6b7280;
+  --radius: 10px;
+}
+
+/* ---------- Page ---------- */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; font-size: 16px; color: var(--text); background: var(--bg); }
+main { padding: 16px 16px 80px; max-width: 480px; margin: 0 auto; }
+
+/* ---------- Top bar and panic button ---------- */
+.top { display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; border-bottom: 1px solid #e5e7eb; }
+.panic { min-height: 44px; padding: 0 14px; border-radius: var(--radius); border: 0; background: var(--danger); color: #fff; }
+
+/* ---------- Menu ---------- */
+.tabs { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: #fff; border-top: 1px solid #e5e7eb; }
+.tabs button { flex: 1; min-height: 52px; border: 0; background: none; font: inherit; }
+.tabs button.on { color: var(--accent); font-weight: 600; }
+
+/* ---------- Common ---------- */
+button { font: inherit; min-height: 44px; }
+textarea { width: 100%; font: inherit; padding: 8px; border-radius: var(--radius); border: 1px solid #cbd5e1; }
+
+/* ---------- Screens: HERE YOU WILL WRITE the styles per screen ---------- */
+/* Home */
+/* Control Centre */
+/* Fact-Check */
+/* Social Space */
+/* What Has Worked */
+/* Talk to someone */
+/* Panic sheet and quick-exit cover */

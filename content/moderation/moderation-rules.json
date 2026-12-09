@@ -1,0 +1,13 @@
+{
+  "_team": "Content (branch: content), with the young people. Used by server/moderation.js.",
+  "_here_you_will_write": "Word lists in the young people's slang and languages, and the messages the poster sees. Order: danger, then personal details, then unkind.",
+  "danger": { "phrases": [] },
+  "personalInfo": { "patterns": [] },
+  "unkind": { "phrases": [] },
+  "messages": {
+    "danger": "",
+    "personalInfo": "",
+    "unkind": "",
+    "published": "Posted. Thank you for sharing."
+  }
+}

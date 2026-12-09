@@ -1,5 +1,7 @@
 # Design principles
 
+TEAM: UX/UI (BRANCH: ux).
+
 The young people's non-negotiables, from their journey maps and co-design sessions. Write them in their words. Every design decision is checked against this list.
 
 Starting points from the research (the young people confirm, change or replace them):

@@ -28,5 +28,4 @@ From GRIT's briefing for technical experts. GRIT holds full safeguarding respons
 ## In the product
 
 - Nothing reads, scans or monitors private messages. Second Thought is under ethical review and is not built.
-- Every pretend feature says so on screen ("Demo: nobody is alerted").
 - Any flagged post goes to a person. Nothing is decided by a machine alone.

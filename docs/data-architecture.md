@@ -1,5 +1,7 @@
 # Data architecture (Sprint 1 decisions)
 
+TEAM: Back-end and Safety (BRANCH: backend). Sprint 1 milestone.
+
 Answer each question in plain words. Data minimisation first: if we don't need it, we don't collect it.
 
 | Data | Do we need it? | Where is it kept? | For how long? | Who can see it? | Does it leave the phone? |
@@ -20,7 +22,7 @@ Answer each question in plain words. Data minimisation first: if we don't need i
 
 - Prototype: data saved only on the phone (browser storage). No accounts, no database. Nothing personal leaves the phone.
 - Fact-Check: only the post the young person chooses goes to the AI, and the AI provider is told not to store it.
-- Danger posts: in the prototype they go to a demo "trained adult" screen. In a real version they need a real route to GRIT.
+- Danger posts: in the prototype they go to a "trained adult" screen. In a real version they need a real route to GRIT.
 - Anonymity: a pseudonym only. No location, no contacts, no photos of the person.
 
 ## Real version needs (write down, don't build now)

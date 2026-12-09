@@ -1,6 +1,6 @@
 # Features: what the young people asked for, and what we build
 
-From the concept brief. The young people decide what goes into the demo (`docs/scope.md`).
+From the concept brief. The young people decide what goes into the prototype (`docs/scope.md`).
 
 | Feature | What it does | From the research | Teams involved |
 |---|---|---|---|
@@ -14,6 +14,6 @@ From the concept brief. The young people decide what goes into the demo (`docs/s
 
 ## Hard limits to explain early (feasibility)
 
-- An outside app **can't change settings inside** Instagram, TikTok, Facebook or WhatsApp. It can guide the young person to each setting and open the right app. See `backend/platform-access.md`.
+- An outside app **can't change settings inside** Instagram, TikTok, Facebook or WhatsApp. It can guide the young person to each setting and open the right app. See `docs/platform-access.md`.
 - "Choose the age group whose content I see" isn't offered by these platforms. Closest options: Teen Accounts, Restricted Mode, sensitive content controls, private accounts.
 - "Tap a post in another app" means **sharing** the post to our app (share sheet), or a screenshot.

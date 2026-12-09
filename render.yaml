@@ -1,0 +1,14 @@
+# Back-end team: settings for putting the app online on Render (free plan).
+# Render builds the main branch. The key is typed into Render's dashboard, never here.
+services:
+  - type: web
+    name: grit-youth-safety-app
+    runtime: node
+    plan: free
+    buildCommand: echo "no build needed"
+    startCommand: npm start
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: FACTCHECK_MODEL
+        value: gpt-5-mini

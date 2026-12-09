@@ -1,0 +1,13 @@
+{
+  "_team": "UX/UI (branch: ux). Every word on the screens lives here, so the young people can change words without touching code.",
+  "_here_you_will_write": "Replace each text with the young people's words. Plain, short, no blame. Front-end reads these (app.text.home.title and so on).",
+  "appName": "App name",
+  "menu": { "home": "Home", "control-centre": "Control", "fact-check": "Fact-Check", "social-space": "Space", "what-has-worked": "Worked" },
+  "home": { "title": "Home", "intro": "" },
+  "controlCentre": { "title": "Control Centre", "intro": "" },
+  "factCheck": { "title": "Fact-Check", "intro": "", "button": "Check", "aiWarning": "Checked by AI. AI can be wrong." },
+  "socialSpace": { "title": "Social Space", "intro": "" },
+  "whatHasWorked": { "title": "What Has Worked", "intro": "" },
+  "talkToSomeone": { "title": "Talk to someone", "intro": "Only if you want to. You can stop any time." },
+  "panic": { "button": "Help", "title": "Need help?" }
+}
