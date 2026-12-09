@@ -1,6 +1,6 @@
 {
-  "_team": "Content (branch: content). Paths checked on real phones (Android and iPhone).",
-  "_here_you_will_write": "Goals, and for each app the steps: id, goals, title, what (why it helps), path (the exact taps).",
+  "_about": "Steps to each app's safety settings. Owner: Content (branch: content). Paths checked on real phones (Android and iPhone).",
+  "_how_to_write": "Goals, and for each app the steps: id, goals, title, what (why it helps), path (the exact taps).",
   "goals": [],
   "apps": {}
 }

@@ -1,12 +1,12 @@
-# Safeguarding and data rules for this repo
+# Safeguarding and data rules
 
 From GRIT's briefing for technical experts. GRIT holds full safeguarding responsibility.
 
 ## Data
 
 - The prototype uses **test data only**. No real personal information about young people goes into the build.
-- The young people's research data stays with GRIT. Don't copy, export or keep participant data or research materials, and never put them in this repo.
-- Follow data minimisation and POPIA: collect only what a feature needs, keep it only as long as needed.
+- The young people's research data stays with GRIT. Don't copy, export or keep it, and never put it in this repo.
+- Data minimisation and POPIA: collect only what a feature needs, keep it only as long as needed.
 - All sample posts, screenshots and voice notes are made up. Fake accounts say "(fake account)".
 
 ## In the room

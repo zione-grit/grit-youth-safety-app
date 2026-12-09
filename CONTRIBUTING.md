@@ -1,50 +1,44 @@
 # How we work
 
-## Your branch, your files
+## Your branch, your folder
 
-| Team | Branch |
-|---|---|
-| UX/UI | `ux` |
-| Front-end | `frontend` |
-| Back-end and Safety | `backend` |
-| Content, safeguarding and moderation | `content` |
-| Merging team | `main` |
+| Team | Branch | Folder |
+|---|---|---|
+| UX/UI | `ux` | `ux/` |
+| Front-end | `frontend` | `frontend/` |
+| Back-end and Safety | `backend` | `backend/` and the settings files at the top |
+| Content, safeguarding and moderation | `content` | `content/` |
+| Merging team | `main` | `docs/` |
 
-The top of every file says which team edits it. Only edit your team's files. If you need something changed in another team's file, ask that team, or write it in the regroup notes.
+The top of every file says who works on it and what goes in it. Need a change in another team's file? Ask that team.
 
 ## Editing on the GitHub website
 
-1. Pick your branch in the branch menu (top left, it says `main`). **Always check this first.**
-2. Open the file → pencil icon → edit.
-3. **Commit changes**, with a short message in plain words ("Fact-Check screen shows sources"). Commit to your branch.
+1. Pick your branch in the branch menu (top left, it says `main`). **Check this first, every time.**
+2. Open the file → pencil icon → write → **Commit changes** to your branch, with a short message in plain words.
+3. Many files at once: press **.** on the repo page to open the editor in the browser.
 
-For many files: press **.** on the repo page for the browser editor (github.dev).
-
-## Adding a new file
-
-Open your team's folder → **Add file → Create new file** (or **Upload files**). Start the file with the same kind of team note as the others.
+New file: open your folder → **Add file → Create new file** or **Upload files**.
 
 ## With Git on a laptop
 
 ```
 git clone <repo link>
-cd grit-youth-safety-app
 git switch <your-branch>
-# edit, then:
 git add .
 git commit -m "What you did"
 git push
 ```
 
-Before each session: `git pull`. After a merge, get the joined-up app into your branch: `git pull origin main`.
+Before each session: `git pull`. After a merge: `git pull origin main`.
 
-## Merging (merging team only, on main)
+## Merging (merging team, on main)
 
 1. **Pull requests → New pull request**: base `main`, compare a team branch.
 2. Check: the app starts, every screen opens, no keys, no real data.
-3. **Merge**. Do one team at a time, and test after each.
-4. Tell the teams to bring `main` into their branch: on GitHub, open a pull request from `main` into their branch and merge it, or with Git, `git pull origin main`.
+3. Merge one team at a time, and test after each.
+4. Each team then brings `main` into its branch.
 
 ## Never commit
 
-Keys or `.env`, real personal data, the programme's research data, or files over 20 MB.
+Keys or `.env`, real personal data, the programme's research data, files over 20 MB.

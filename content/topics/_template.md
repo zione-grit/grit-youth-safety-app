@@ -1,13 +1,13 @@
 # Topic name
 
-TEAM: Content (BRANCH: content). One topic per file. Copy this file and give the copy a short name, for example `scams.md`. Files starting with _ are never used by the app or the AI.
+Owner: Content (branch: content). One topic per file: copy this file and give it a short name, for example `scams.md`. Files starting with `_` are templates and are never used.
 
-Checked: not yet (date and the adult who checked every fact)
+Checked: (date, and the adult who checked every fact)
 Written by: (team or research group)
 Sources: (sites from the trusted list)
 
 ## What's true
-- HERE YOU WILL WRITE: one short fact per line, in our own words.
+- One short fact per line, in our own words.
 
 ## Myths we see
 - "What the fake post says": what is actually true.

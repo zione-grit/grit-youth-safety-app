@@ -1,14 +1,14 @@
-# Back-end team: settings for putting the app online on Render (free plan).
-# Render builds the main branch. The key is typed into Render's dashboard, never here.
-services:
-  - type: web
-    name: grit-youth-safety-app
-    runtime: node
-    plan: free
-    buildCommand: echo "no build needed"
-    startCommand: npm start
-    envVars:
-      - key: OPENAI_API_KEY
-        sync: false
-      - key: FACTCHECK_MODEL
-        value: gpt-5-mini
+# ================================================================
+# render.yaml: settings for putting the app online on Render
+# Owner: Back-end team (branch: backend)
+# ================================================================
+# What goes here:
+# - The service type (a web service) and the free plan
+# - The build command (installing packages, if any)
+# - The start command (the same as "start" in package.json)
+# - The names of the settings Render needs, for example OPENAI_API_KEY.
+#   NEVER the key itself: it is typed into Render's dashboard.
+#
+# Render builds the main branch. The free plan sleeps when nobody uses it:
+# open the link a few minutes before presenting.
+# ================================================================

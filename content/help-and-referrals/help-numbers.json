@@ -1,6 +1,6 @@
 {
-  "_team": "Content (branch: content)",
-  "_here_you_will_write": "Help lines shown in the app: name, number, when, for whom. EVERY number checked by an adult before it goes live.",
+  "_about": "Help lines shown in the app. Owner: Content (branch: content). EVERY number checked by an adult before it goes live.",
+  "_how_to_write": "One entry per line: name, number, when (hours), for (who it helps).",
   "checkedBy": "",
   "checkedOn": "",
   "numbers": []
