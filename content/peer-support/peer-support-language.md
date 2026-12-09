@@ -1,4 +1,5 @@
 <!--
   peer-support-language.md  ·  Content team
-  How we reply to each other in the Social Space and What Has Worked: what to say, what not to say.
+  This file will hold how young people reply to each other.
+  For example: what to say ("It's not your fault"), what not to say, etc.
 -->

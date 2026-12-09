@@ -1,4 +1,3 @@
 // server.js  ·  Back-end team
-// The server: sends the app to the phone, and answers its requests.
-// Fact-Check request -> factcheck.js. New post -> moderation.js. Checks limits.js first.
-// Never writes what young people typed into the logs.
+// This file will hold the server: it sends the app to the phone and answers its requests.
+// For example: a post to check goes to factcheck.js, a new post goes to moderation.js, etc.

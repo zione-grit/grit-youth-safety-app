@@ -1,3 +1,4 @@
 // what-has-worked.js  ·  Front-end team
-// What Has Worked: posts on what helped after online harm, with tags and search.
-// Tags and prompts come from content/peer-support/what-has-worked.json.
+// This file will hold the What Has Worked screen.
+// Young people share what helped them, and others can search by topic (Scams, Bullying, etc.).
+// Posts are checked the same way as in the Social Space.

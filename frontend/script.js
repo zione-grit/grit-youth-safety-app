@@ -1,4 +1,4 @@
 // script.js  ·  Front-end team
-// Starts the app and moves between screens when the menu is tapped.
-// Loads the words (ux/ui-text.json) and the content files.
-// Saves choices on the phone only (pseudonym, Control Centre progress).
+// This file will hold what makes the app work.
+// For example: showing the right screen when someone taps the menu, loading the words and content,
+// and saving choices on the phone (pseudonym, progress, etc.).

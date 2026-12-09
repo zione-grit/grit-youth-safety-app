@@ -1,4 +1,5 @@
 <!--
   design-principles.md  ·  UX/UI team
-  The young people's non-negotiables for how the app looks and feels.
+  This file will hold the young people's rules for how the app should look and feel.
+  For example: "never blame", "always show a way out", etc.
 -->

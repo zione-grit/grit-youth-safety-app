@@ -1,4 +1,4 @@
 // moderation.js  ·  Back-end team
-// Checks each post before it shows, in this order:
-// 1 danger -> to a trained adult   2 personal details -> sent back   3 unkind -> held   4 fine -> published.
-// Word lists come from content/moderation/moderation-rules.json. A person always decides.
+// This file will hold the check every post goes through before it shows.
+// For example: danger goes to a trained adult, personal details are sent back, unkind words are held, etc.
+// The word lists come from the Content team (content/moderation/).

@@ -1,3 +1,4 @@
 // social-space.js  ·  Front-end team
-// Social Space: feed of posts under pseudonyms, writing a post, like and report.
-// Every post goes to the server's moderation check before it shows.
+// This file will hold the Social Space screen.
+// For example: posts from young people under made-up names, writing a post, like, report, etc.
+// Each post is checked by the Back-end (backend/moderation.js) before it shows.

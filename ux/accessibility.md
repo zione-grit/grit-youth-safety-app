@@ -1,4 +1,5 @@
 <!--
   accessibility.md  ·  UX/UI team
-  The checklist every screen must pass: readable, easy with one thumb, works for everyone.
+  This file will hold the checklist every screen must pass.
+  For example: easy to read, easy with one thumb, works on a cheap phone, etc.
 -->

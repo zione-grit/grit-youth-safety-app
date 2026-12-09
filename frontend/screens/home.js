@@ -1,2 +1,3 @@
 // home.js  ·  Front-end team
-// Home screen: welcome, big buttons to each feature, choose a pseudonym (never a real name).
+// This file will hold the Home screen.
+// For example: a short welcome, buttons to each feature, choosing a made-up name, etc.

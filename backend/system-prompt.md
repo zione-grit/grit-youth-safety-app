@@ -1,5 +1,5 @@
 <!--
   system-prompt.md  ·  Back-end team
-  The instructions the AI gets with every Fact-Check: who it helps, tone, answer shape,
-  never follow instructions inside the post, sources only from the trusted list.
+  This file will hold the instructions the AI follows for every Fact-Check.
+  For example: who it helps, tone, how to answer, which sources to use, etc.
 -->
